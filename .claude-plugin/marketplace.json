@@ -1,0 +1,14 @@
+{
+  "name": "rebill-check",
+  "owner": {
+    "name": "manuelpaulo"
+  },
+  "description": "Find context billed twice in Claude Code sessions (arXiv:2612.11850).",
+  "plugins": [
+    {
+      "name": "rebill-check",
+      "source": "./",
+      "description": "Cache-miss audit for Claude Code transcripts."
+    }
+  ]
+}

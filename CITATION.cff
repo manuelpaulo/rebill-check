@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper it implements."
+title: "rebill-check"
+authors:
+  - name: "manuelpaulo"
+repository-code: "https://github.com/manuelpaulo/rebill-check"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent"
+  authors:
+    - family-names: Torun
+      given-names: Hakan
+    - family-names: Yılmaz
+      given-names: Ali
+  journal: "arXiv preprint arXiv:2612.11850"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.11850"

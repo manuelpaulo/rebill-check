@@ -1,0 +1,20 @@
+{
+  "name": "rebill-check",
+  "version": "0.1.0",
+  "description": "Find context your coding agent paid for twice. Reads Claude Code transcripts and measures cache misses after long pauses and prompt rewrites, with their extra cost. Implements the usage-report check of arXiv:2612.11850.",
+  "author": {
+    "name": "manuelpaulo"
+  },
+  "homepage": "https://github.com/manuelpaulo/rebill-check",
+  "repository": "https://github.com/manuelpaulo/rebill-check",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "token-usage",
+    "prompt-caching",
+    "cost-optimization",
+    "coding-agents",
+    "agent-skills"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}
