@@ -6,6 +6,31 @@
 
 **Find the context your coding agent paid for twice.**
 
+## In plain words
+
+**The problem.** AI coding assistants send a lot of text to the model on
+every step. To save money, that text is kept in a short-term cache, so the
+same part is not paid for twice. When something breaks the cache, you pay
+for the same text again without knowing.
+
+**Why it matters.** It shows up only as a bigger bill. The paper found
+several hidden causes of this in a real coding assistant.
+
+**What this repo does.** It reads the records Claude Code already keeps on
+your computer and tells you how much text was paid for twice, and why: either
+you took a long break (the cache expired, which is normal) or something
+changed the earlier text (a defect worth fixing).
+
+**What we saw.** On 107 real sessions (10,441 requests), Claude Code itself
+was almost perfect: one small rewrite. Paying twice came from breaks: 8% of
+the input cost, mostly after pauses of more than 8 hours.
+
+**Who it is for.** People who pay for Claude Code usage and want to know
+where the money goes. It only reads your local records; it changes nothing
+and sends nothing anywhere.
+
+## For developers
+
 *Where the Tokens Go* (Torun and Yılmaz,
 [arXiv:2612.11850](https://arxiv.org/abs/2612.11850)) measured cost from inside
 a production coding agent. Among its findings: four classes of harness defects
